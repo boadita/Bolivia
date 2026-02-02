@@ -1,0 +1,2209 @@
+[
+  {
+    "id": "la_paz",
+    "NOMBRE": "LA PAZ",
+    "CAPITAL": "LA PAZ",
+    "PROVINCIAS": [
+      {
+        "id": "murillo",
+        "NOMBRE": "MURILLO",
+        "CAPITAL": "PALCA",
+        "MUNICIPIOS": [
+          {
+            "id": "la-paz",
+            "NOMBRE": "LA PAZ"
+          },
+          {
+            "id": "el-alto",
+            "NOMBRE": "EL ALTO"
+          },
+          {
+            "id": "palca",
+            "NOMBRE": "PALCA"
+          },
+          {
+            "id": "mecapaca",
+            "NOMBRE": "MECAPACA"
+          },
+          {
+            "id": "achocalla",
+            "NOMBRE": "ACHOCALLA"
+          }
+        ]
+      },
+      {
+        "id": "los_andes",
+        "NOMBRE": "LOS ANDES",
+        "CAPITAL": "PUCARANI",
+        "MUNICIPIOS": [
+          {
+            "id": "pucarani",
+            "NOMBRE": "PUCARANI"
+          },
+          {
+            "id": "laja",
+            "NOMBRE": "LAJA"
+          },
+          {
+            "id": "batallas",
+            "NOMBRE": "BATALLAS"
+          },
+          {
+            "id": "puerto-perez",
+            "NOMBRE": "PUERTO PÉREZ"
+          }
+        ]
+      },
+      {
+        "id": "loayza",
+        "NOMBRE": "LOAYZA",
+        "CAPITAL": "LURIBAY",
+        "MUNICIPIOS": [
+          {
+            "id": "luribay",
+            "NOMBRE": "LURIBAY"
+          },
+          {
+            "id": "sapahaqui",
+            "NOMBRE": "SAPAHAQUI"
+          },
+          {
+            "id": "yaco",
+            "NOMBRE": "YACO"
+          },
+          {
+            "id": "malla",
+            "NOMBRE": "MALLA"
+          },
+          {
+            "id": "cairoma",
+            "NOMBRE": "CAIROMA"
+          }
+        ]
+      },
+      {
+        "id": "aroma",
+        "NOMBRE": "AROMA",
+        "CAPITAL": "SICA SICA",
+        "MUNICIPIOS": [
+          {
+            "id": "sica-sica",
+            "NOMBRE": "SICA SICA"
+          },
+          {
+            "id": "umala",
+            "NOMBRE": "UMALA"
+          },
+          {
+            "id": "ayo-ayo",
+            "NOMBRE": "AYO AYO"
+          },
+          {
+            "id": "calamarca",
+            "NOMBRE": "CALAMARCA"
+          },
+          {
+            "id": "patacamaya",
+            "NOMBRE": "PATACAMAYA"
+          },
+          {
+            "id": "colquencha",
+            "NOMBRE": "COLQUENCHA"
+          },
+          {
+            "id": "collana",
+            "NOMBRE": "COLLANA"
+          }
+        ]
+      },
+      {
+        "id": "omasuyos",
+        "NOMBRE": "OMASUYOS",
+        "CAPITAL": "ACHACACHI",
+        "MUNICIPIOS": [
+          {
+            "id": "achacachi",
+            "NOMBRE": "ACHACACHI"
+          },
+          {
+            "id": "ancoraimes",
+            "NOMBRE": "ANCORAIMES"
+          },
+          {
+            "id": "chua-cocani",
+            "NOMBRE": "CHUA COCANI"
+          },
+          {
+            "id": "huarina",
+            "NOMBRE": "HUARINA"
+          },
+          {
+            "id": "santiago-de-huata",
+            "NOMBRE": "SANTIAGO DE HUATA"
+          },
+          {
+            "id": "huatajata",
+            "NOMBRE": "HUATAJATA"
+          }
+        ]
+      },
+      {
+        "id": "camacho",
+        "NOMBRE": "CAMACHO",
+        "CAPITAL": "PUERTO ACOSTA",
+        "MUNICIPIOS": [
+          {
+            "id": "puerto-acosta",
+            "NOMBRE": "PUERTO ACOSTA"
+          },
+          {
+            "id": "mocomoco",
+            "NOMBRE": "MOCOMOCO"
+          },
+          {
+            "id": "puerto-carabuco",
+            "NOMBRE": "PUERTO CARABUCO"
+          },
+          {
+            "id": "humamanta",
+            "NOMBRE": "HUMAMANTA"
+          },
+          {
+            "id": "escoma",
+            "NOMBRE": "ESCOMA"
+          }
+        ]
+      },
+      {
+        "id": "munhecas",
+        "NOMBRE": "MUÑECAS",
+        "CAPITAL": "CHUMA",
+        "MUNICIPIOS": [
+          {
+            "id": "chuma",
+            "NOMBRE": "CHUMA"
+          },
+          {
+            "id": "ayata",
+            "NOMBRE": "AYATA"
+          },
+          {
+            "id": "aucapata",
+            "NOMBRE": "AUCAPATA"
+          }
+        ]
+      },
+      {
+        "id": "bautista_saavedra",
+        "NOMBRE": "BAUTISTA SAAVEDRA",
+        "CAPITAL": "CHARAZANI",
+        "MUNICIPIOS": [
+          {
+            "id": "charazani",
+            "NOMBRE": "CHARAZANI"
+          },
+          {
+            "id": "curva",
+            "NOMBRE": "CURVA"
+          }
+        ]
+      },
+      {
+        "id": "manco_kapac",
+        "NOMBRE": "MANCO KAPAC",
+        "CAPITAL": "COPACABANA",
+        "MUNICIPIOS": [
+          {
+            "id": "copacabana",
+            "NOMBRE": "COPACABANA"
+          },
+          {
+            "id": "san-pedro-de-tiquina",
+            "NOMBRE": "SAN PEDRO DE TIQUINA"
+          },
+          {
+            "id": "tito-yupanqui",
+            "NOMBRE": "TITO YUPANQUI"
+          }
+        ]
+      },
+      {
+        "id": "ingavi",
+        "NOMBRE": "INGAVI",
+        "CAPITAL": "VIACHA",
+        "MUNICIPIOS": [
+          {
+            "id": "viacha",
+            "NOMBRE": "VIACHA"
+          },
+          {
+            "id": "guaqui",
+            "NOMBRE": "GUAQUI"
+          },
+          {
+            "id": "tihuanacu",
+            "NOMBRE": "TIHUANACU"
+          },
+          {
+            "id": "desaguadero",
+            "NOMBRE": "DESAGUADERO"
+          },
+          {
+            "id": "san-andres-de-machaca",
+            "NOMBRE": "SAN ANDRÉS DE MACHACA"
+          },
+          {
+            "id": "jesus-de-machaca",
+            "NOMBRE": "JESÚS DE MACHACA"
+          },
+          {
+            "id": "taraco",
+            "NOMBRE": "TARACO"
+          }
+        ]
+      },
+      {
+        "id": "caranavi",
+        "NOMBRE": "CARANAVI",
+        "CAPITAL": "CARANAVI",
+        "MUNICIPIOS": [
+          {
+            "id": "caranavi",
+            "NOMBRE": "CARANAVI"
+          },
+          {
+            "id": "alto-beni",
+            "NOMBRE": "ALTO BENI"
+          }
+        ]
+      },
+      {
+        "id": "nor_yungas",
+        "NOMBRE": "NOR YUNGAS",
+        "CAPITAL": "COROICO",
+        "MUNICIPIOS": [
+          {
+            "id": "coroico",
+            "NOMBRE": "COROICO"
+          },
+          {
+            "id": "coripata",
+            "NOMBRE": "CORIPATA"
+          }
+        ]
+      },
+      {
+        "id": "sud_yungas",
+        "NOMBRE": "SUD YUNGAS",
+        "CAPITAL": "CHULUMANI",
+        "MUNICIPIOS": [
+          {
+            "id": "chulumani",
+            "NOMBRE": "CHULUMANI"
+          },
+          {
+            "id": "irupana",
+            "NOMBRE": "IRUPANA"
+          },
+          {
+            "id": "yanacachi",
+            "NOMBRE": "YANACACHI"
+          },
+          {
+            "id": "palos-blancos",
+            "NOMBRE": "PALOS BLANCOS"
+          },
+          {
+            "id": "la-asunta",
+            "NOMBRE": "LA ASUNTA"
+          }
+        ]
+      },
+      {
+        "id": "inquisivi",
+        "NOMBRE": "INQUISIVI",
+        "CAPITAL": "INQUISIVI",
+        "MUNICIPIOS": [
+          {
+            "id": "inquisivi",
+            "NOMBRE": "INQUISIVI"
+          },
+          {
+            "id": "quime",
+            "NOMBRE": "QUIME"
+          },
+          {
+            "id": "cajuata",
+            "NOMBRE": "CAJUATA"
+          },
+          {
+            "id": "colquiri",
+            "NOMBRE": "COLQUIRI"
+          },
+          {
+            "id": "ichoca",
+            "NOMBRE": "ICHOCA"
+          },
+          {
+            "id": "villa-libertad-licoma",
+            "NOMBRE": "VILLA LIBERTAD LICOMA"
+          }
+        ]
+      },
+      {
+        "id": "pacajes",
+        "NOMBRE": "PACAJES",
+        "CAPITAL": "CORO CORO",
+        "MUNICIPIOS": [
+          {
+            "id": "coro-coro",
+            "NOMBRE": "CORO CORO"
+          },
+          {
+            "id": "caquiaviri",
+            "NOMBRE": "CAQUIAVIRI"
+          },
+          {
+            "id": "calacoto",
+            "NOMBRE": "CALACOTO"
+          },
+          {
+            "id": "comanche",
+            "NOMBRE": "COMANCHE"
+          },
+          {
+            "id": "charanha",
+            "NOMBRE": "CHARAÑA"
+          },
+          {
+            "id": "waldo-ballivian",
+            "NOMBRE": "WALDO BALLIVIÁN"
+          },
+          {
+            "id": "nazcara-de-pacajes",
+            "NOMBRE": "NAZCARA DE PACAJES"
+          },
+          {
+            "id": "callapa",
+            "NOMBRE": "CALLAPA"
+          }
+        ]
+      },
+      {
+        "id": "larecaja",
+        "NOMBRE": "LARECAJA",
+        "CAPITAL": "SORATA",
+        "MUNICIPIOS": [
+          {
+            "id": "sorata",
+            "NOMBRE": "SORATA"
+          },
+          {
+            "id": "guanay",
+            "NOMBRE": "GUANAY"
+          },
+          {
+            "id": "tacacoma",
+            "NOMBRE": "TACACOMA"
+          },
+          {
+            "id": "quiabaya",
+            "NOMBRE": "QUIABAYA"
+          },
+          {
+            "id": "combaya",
+            "NOMBRE": "COMBAYA"
+          },
+          {
+            "id": "tipuani",
+            "NOMBRE": "TIPUANI"
+          },
+          {
+            "id": "mapiri",
+            "NOMBRE": "MAPIRI"
+          },
+          {
+            "id": "teoponte",
+            "NOMBRE": "TEOPONTE"
+          }
+        ]
+      },
+      {
+        "id": "jose_manuel_pando",
+        "NOMBRE": "JOSÉ MANUEL PANDO",
+        "CAPITAL": "SANTIAGO DE MACHACA",
+        "MUNICIPIOS": [
+          {
+            "id": "santiago-de-machaca",
+            "NOMBRE": "SANTIAGO DE MACHACA"
+          },
+          {
+            "id": "catacora",
+            "NOMBRE": "CATACORA"
+          }
+        ]
+      },
+      {
+        "id": "gualberto_villarroel",
+        "NOMBRE": "GUALBERTO VILLARROEL",
+        "CAPITAL": "CURAHUARA",
+        "MUNICIPIOS": [
+          {
+            "id": "curahuara",
+            "NOMBRE": "CURAHUARA"
+          },
+          {
+            "id": "papelpampa",
+            "NOMBRE": "PAPELPAMPA"
+          },
+          {
+            "id": "chacarilla",
+            "NOMBRE": "CHACARILLA"
+          }
+        ]
+      },
+      {
+        "id": "franz_tamayo",
+        "NOMBRE": "FRANZ TAMAYO",
+        "CAPITAL": "APOLO",
+        "MUNICIPIOS": [
+          {
+            "id": "apolo",
+            "NOMBRE": "APOLO"
+          },
+          {
+            "id": "pelechuco",
+            "NOMBRE": "PELECHUCO"
+          }
+        ]
+      },
+      {
+        "id": "iturralde",
+        "NOMBRE": "ITURRALDE",
+        "CAPITAL": "IXIAMAS",
+        "MUNICIPIOS": [
+          {
+            "id": "ixiamas",
+            "NOMBRE": "IXIAMAS"
+          },
+          {
+            "id": "san-buenaventura",
+            "NOMBRE": "SAN BUENAVENTURA"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chuquisaca",
+    "NOMBRE": "CHUQUISACA",
+    "CAPITAL": "SUCRE",
+    "PROVINCIAS": [
+      {
+        "id": "oropeza",
+        "NOMBRE": "OROPEZA",
+        "CAPITAL": "SUCRE",
+        "MUNICIPIOS": [
+          {
+            "id": "sucre",
+            "NOMBRE": "SUCRE"
+          },
+          {
+            "id": "yotala",
+            "NOMBRE": "YOTALA"
+          },
+          {
+            "id": "poroma",
+            "NOMBRE": "POROMA"
+          }
+        ]
+      },
+      {
+        "id": "yamparaez",
+        "NOMBRE": "YAMPARAEZ",
+        "CAPITAL": "TARABUCO",
+        "MUNICIPIOS": [
+          {
+            "id": "tarabuco",
+            "NOMBRE": "TARABUCO"
+          },
+          {
+            "id": "yamparaez",
+            "NOMBRE": "YAMPARAEZ"
+          }
+        ]
+      },
+      {
+        "id": "zudanhez",
+        "NOMBRE": "ZUDÁÑEZ",
+        "CAPITAL": "VILLA ZUDÁÑEZ",
+        "MUNICIPIOS": [
+          {
+            "id": "villa-zudanhez",
+            "NOMBRE": "VILLA ZUDÁÑEZ"
+          },
+          {
+            "id": "presto",
+            "NOMBRE": "PRESTO"
+          },
+          {
+            "id": "mojocoya",
+            "NOMBRE": "MOJOCOYA"
+          },
+          {
+            "id": "icla",
+            "NOMBRE": "ICLA"
+          }
+        ]
+      },
+      {
+        "id": "belisario_boeto",
+        "NOMBRE": "BELISARIO BOETO",
+        "CAPITAL": "VILLA SERRANO",
+        "MUNICIPIOS": [
+          {
+            "id": "villa-serrano",
+            "NOMBRE": "VILLA SERRANO"
+          }
+        ]
+      },
+      {
+        "id": "tomina",
+        "NOMBRE": "TOMINA",
+        "CAPITAL": "PADILLA",
+        "MUNICIPIOS": [
+          {
+            "id": "padilla",
+            "NOMBRE": "PADILLA"
+          },
+          {
+            "id": "tomina",
+            "NOMBRE": "TOMINA"
+          },
+          {
+            "id": "sopachuy",
+            "NOMBRE": "SOPACHUY"
+          },
+          {
+            "id": "villa-alcala",
+            "NOMBRE": "VILLA ALCALÁ"
+          },
+          {
+            "id": "el-villar",
+            "NOMBRE": "EL VILLAR"
+          }
+        ]
+      },
+      {
+        "id": "azurduy",
+        "NOMBRE": "AZURDUY",
+        "CAPITAL": "AZURDUY",
+        "MUNICIPIOS": [
+          {
+            "id": "azurduy",
+            "NOMBRE": "AZURDUY"
+          },
+          {
+            "id": "tarvita",
+            "NOMBRE": "TARVITA"
+          }
+        ]
+      },
+      {
+        "id": "nor_cinti",
+        "NOMBRE": "NOR CINTI",
+        "CAPITAL": "CAMARGO",
+        "MUNICIPIOS": [
+          {
+            "id": "camargo",
+            "NOMBRE": "CAMARGO"
+          },
+          {
+            "id": "san-lucas",
+            "NOMBRE": "SAN LUCAS"
+          },
+          {
+            "id": "incahuasi",
+            "NOMBRE": "INCAHUASI"
+          },
+          {
+            "id": "villa-charcas",
+            "NOMBRE": "VILLA CHARCAS"
+          }
+        ]
+      },
+      {
+        "id": "sud_cinti",
+        "NOMBRE": "SUD CINTI",
+        "CAPITAL": "VILLA ABECIA",
+        "MUNICIPIOS": [
+          {
+            "id": "villa-abecia",
+            "NOMBRE": "VILLA ABECIA"
+          },
+          {
+            "id": "culpina",
+            "NOMBRE": "CULPINA"
+          },
+          {
+            "id": "las-carreras",
+            "NOMBRE": "LAS CARRERAS"
+          }
+        ]
+      },
+      {
+        "id": "hernando_siles",
+        "NOMBRE": "HERNANDO SILES",
+        "CAPITAL": "MONTEAGUDO",
+        "MUNICIPIOS": [
+          {
+            "id": "monteagudo",
+            "NOMBRE": "MONTEAGUDO"
+          },
+          {
+            "id": "huacareta",
+            "NOMBRE": "HUACARETA"
+          }
+        ]
+      },
+      {
+        "id": "luis_calvo",
+        "NOMBRE": "LUIS CALVO",
+        "CAPITAL": "VILLA VACA GUZMÁN",
+        "MUNICIPIOS": [
+          {
+            "id": "villa-vaca-guzman",
+            "NOMBRE": "VILLA VACA GUZMÁN"
+          },
+          {
+            "id": "huacaya",
+            "NOMBRE": "HUACAYA"
+          },
+          {
+            "id": "machareti",
+            "NOMBRE": "MACHARETI"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "potosi",
+    "NOMBRE": "POTOSÍ",
+    "CAPITAL": "POTOSÍ",
+    "PROVINCIAS": [
+      {
+        "id": "tomas_frias",
+        "NOMBRE": "TOMÁS FRÍAS",
+        "CAPITAL": "POTOSÍ",
+        "MUNICIPIOS": [
+          {
+            "id": "potosi",
+            "NOMBRE": "POTOSÍ"
+          },
+          {
+            "id": "tinguipaya",
+            "NOMBRE": "TINGUIPAYA"
+          },
+          {
+            "id": "yocalla",
+            "NOMBRE": "YOCALLA"
+          },
+          {
+            "id": "urmiri",
+            "NOMBRE": "URMIRI"
+          }
+        ]
+      },
+      {
+        "id": "bernardino_bilbao",
+        "NOMBRE": "BERNARDINO BILBAO",
+        "CAPITAL": "ARAMPAMPA",
+        "MUNICIPIOS": [
+          {
+            "id": "arampampa",
+            "NOMBRE": "ARAMPAMPA"
+          },
+          {
+            "id": "acasio",
+            "NOMBRE": "ACASIO"
+          }
+        ]
+      },
+      {
+        "id": "alonzo_de_ibanhez",
+        "NOMBRE": "ALONZO DE IBÁÑEZ",
+        "CAPITAL": "SACACA",
+        "MUNICIPIOS": [
+          {
+            "id": "sacaca",
+            "NOMBRE": "SACACA"
+          },
+          {
+            "id": "caripuyo",
+            "NOMBRE": "CARIPUYO"
+          }
+        ]
+      },
+      {
+        "id": "charcas",
+        "NOMBRE": "CHARCAS",
+        "CAPITAL": "SAN PEDRO DE BUENA VISTA",
+        "MUNICIPIOS": [
+          {
+            "id": "san-pedro-de-buena-vista",
+            "NOMBRE": "SAN PEDRO DE BUENA VISTA"
+          },
+          {
+            "id": "toro-toro",
+            "NOMBRE": "TORO TORO"
+          }
+        ]
+      },
+      {
+        "id": "bustillo",
+        "NOMBRE": "BUSTILLO",
+        "CAPITAL": "UNCÍA",
+        "MUNICIPIOS": [
+          {
+            "id": "uncia",
+            "NOMBRE": "UNCÍA"
+          },
+          {
+            "id": "chayanta",
+            "NOMBRE": "CHAYANTA"
+          },
+          {
+            "id": "llallagua",
+            "NOMBRE": "LLALLAGUA"
+          },
+          {
+            "id": "chuquita-ayllu-jucumani",
+            "NOMBRE": "CHUQUITA AYLLU JUCUMANI"
+          }
+        ]
+      },
+      {
+        "id": "chayanta",
+        "NOMBRE": "CHAYANTA",
+        "CAPITAL": "COLQUECHACA",
+        "MUNICIPIOS": [
+          {
+            "id": "colquechaca",
+            "NOMBRE": "COLQUECHACA"
+          },
+          {
+            "id": "ravelo",
+            "NOMBRE": "RAVELO"
+          },
+          {
+            "id": "pocoata",
+            "NOMBRE": "POCOATA"
+          },
+          {
+            "id": "ocuri",
+            "NOMBRE": "OCURÍ"
+          },
+          {
+            "id": "san-pedro-de-macha",
+            "NOMBRE": "SAN PEDRO DE MACHA"
+          }
+        ]
+      },
+      {
+        "id": "cornelio_saavedra",
+        "NOMBRE": "CORNELIO SAAVEDRA",
+        "CAPITAL": "BETANZOS",
+        "MUNICIPIOS": [
+          {
+            "id": "betanzos",
+            "NOMBRE": "BETANZOS"
+          },
+          {
+            "id": "chaqui",
+            "NOMBRE": "CHAQUÍ"
+          },
+          {
+            "id": "tacobamba",
+            "NOMBRE": "TACOBAMBA"
+          }
+        ]
+      },
+      {
+        "id": "jose_maria_linares",
+        "NOMBRE": "JOSÉ MARÍA LINARES",
+        "CAPITAL": "PUNA",
+        "MUNICIPIOS": [
+          {
+            "id": "puna",
+            "NOMBRE": "PUNA"
+          },
+          {
+            "id": "caiza-d",
+            "NOMBRE": "CAIZA D"
+          },
+          {
+            "id": "ckochas",
+            "NOMBRE": "CKOCHAS"
+          }
+        ]
+      },
+      {
+        "id": "antonio_quijarro",
+        "NOMBRE": "ANTONIO QUIJARRO",
+        "CAPITAL": "UYUNI",
+        "MUNICIPIOS": [
+          {
+            "id": "uyuni",
+            "NOMBRE": "UYUNI"
+          },
+          {
+            "id": "tomave",
+            "NOMBRE": "TOMAVE"
+          },
+          {
+            "id": "porco",
+            "NOMBRE": "PORCO"
+          }
+        ]
+      },
+      {
+        "id": "daniel_campos",
+        "NOMBRE": "DANIEL CAMPOS",
+        "CAPITAL": "LLICA",
+        "MUNICIPIOS": [
+          {
+            "id": "llica",
+            "NOMBRE": "LLICA"
+          },
+          {
+            "id": "tahua",
+            "NOMBRE": "TAHUA"
+          }
+        ]
+      },
+      {
+        "id": "baldiviezo",
+        "NOMBRE": "BALDIVIEZO",
+        "CAPITAL": "SAN AGUSTÍN",
+        "MUNICIPIOS": [
+          {
+            "id": "san-agustin",
+            "NOMBRE": "SAN AGUSTÍN"
+          }
+        ]
+      },
+      {
+        "id": "nor_lipez",
+        "NOMBRE": "NOR LÍPEZ",
+        "CAPITAL": "COLCHA K",
+        "MUNICIPIOS": [
+          {
+            "id": "colcha-k",
+            "NOMBRE": "COLCHA K"
+          },
+          {
+            "id": "san-pedro-de-quemes",
+            "NOMBRE": "SAN PEDRO DE QUEMES"
+          }
+        ]
+      },
+      {
+        "id": "sud_lipez",
+        "NOMBRE": "SUD LÍPEZ",
+        "CAPITAL": "SAN PABLO DE LÍPEZ",
+        "MUNICIPIOS": [
+          {
+            "id": "san-pablo-de-lipez",
+            "NOMBRE": "SAN PABLO DE LÍPEZ"
+          },
+          {
+            "id": "san-antonio-de-esmoruco",
+            "NOMBRE": "SAN ANTONIO DE ESMORUCO"
+          },
+          {
+            "id": "mojinete",
+            "NOMBRE": "MOJINETE"
+          }
+        ]
+      },
+      {
+        "id": "nor_chichas",
+        "NOMBRE": "NOR CHICHAS",
+        "CAPITAL": "SANTIAGO DE COTAGAITA",
+        "MUNICIPIOS": [
+          {
+            "id": "santiago-de-cotagaita",
+            "NOMBRE": "SANTIAGO DE COTAGAITA"
+          },
+          {
+            "id": "vitchi",
+            "NOMBRE": "VITCHI"
+          }
+        ]
+      },
+      {
+        "id": "sud_chichas",
+        "NOMBRE": "SUD CHICHAS",
+        "CAPITAL": "TUPIZA",
+        "MUNICIPIOS": [
+          {
+            "id": "tupiza",
+            "NOMBRE": "TUPIZA"
+          },
+          {
+            "id": "atocha",
+            "NOMBRE": "ATOCHA"
+          }
+        ]
+      },
+      {
+        "id": "modesto_omiste",
+        "NOMBRE": "MODESTO OMISTE",
+        "CAPITAL": "VILLAZÓN",
+        "MUNICIPIOS": [
+          {
+            "id": "villazon",
+            "NOMBRE": "VILLAZÓN"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oruro",
+    "NOMBRE": "ORURO",
+    "CAPITAL": "ORURO",
+    "PROVINCIAS": [
+      {
+        "id": "cercado_or",
+        "NOMBRE": "CERCADO",
+        "CAPITAL": "ORURO",
+        "MUNICIPIOS": [
+          {
+            "id": "oruro",
+            "NOMBRE": "ORURO"
+          },
+          {
+            "id": "caracollo",
+            "NOMBRE": "CARACOLLO"
+          },
+          {
+            "id": "el-choro",
+            "NOMBRE": "EL CHORO"
+          },
+          {
+            "id": "paria",
+            "NOMBRE": "PARIA"
+          }
+        ]
+      },
+      {
+        "id": "tomas_barron",
+        "NOMBRE": "TOMÁS BARRÓN",
+        "CAPITAL": "EUCALIPTUS",
+        "MUNICIPIOS": [
+          {
+            "id": "eucaliptus",
+            "NOMBRE": "EUCALIPTUS"
+          }
+        ]
+      },
+      {
+        "id": "dalence",
+        "NOMBRE": "DALENCE",
+        "CAPITAL": "HUANUNI",
+        "MUNICIPIOS": [
+          {
+            "id": "huanuni",
+            "NOMBRE": "HUANUNI"
+          },
+          {
+            "id": "machacamarca",
+            "NOMBRE": "MACHACAMARCA"
+          }
+        ]
+      },
+      {
+        "id": "poopo",
+        "NOMBRE": "POOPÓ",
+        "CAPITAL": "POOPÓ",
+        "MUNICIPIOS": [
+          {
+            "id": "poopo",
+            "NOMBRE": "POOPÓ"
+          },
+          {
+            "id": "paznha",
+            "NOMBRE": "PAZÑA"
+          },
+          {
+            "id": "antequera",
+            "NOMBRE": "ANTEQUERA"
+          }
+        ]
+      },
+      {
+        "id": "abaroa",
+        "NOMBRE": "ABAROA",
+        "CAPITAL": "CHALLAPATA",
+        "MUNICIPIOS": [
+          {
+            "id": "challapata",
+            "NOMBRE": "CHALLAPATA"
+          },
+          {
+            "id": "quillacas",
+            "NOMBRE": "QUILLACAS"
+          }
+        ]
+      },
+      {
+        "id": "sebastian_pagador",
+        "NOMBRE": "SEBASTIÁN PAGADOR",
+        "CAPITAL": "SANTIAGO DE HUARI",
+        "MUNICIPIOS": [
+          {
+            "id": "santiago-de-huari",
+            "NOMBRE": "SANTIAGO DE HUARI"
+          }
+        ]
+      },
+      {
+        "id": "saucari",
+        "NOMBRE": "SAUCARÍ",
+        "CAPITAL": "TOLEDO",
+        "MUNICIPIOS": [
+          {
+            "id": "toledo",
+            "NOMBRE": "TOLEDO"
+          }
+        ]
+      },
+      {
+        "id": "nor_carangas",
+        "NOMBRE": "NOR CARANGAS",
+        "CAPITAL": "HUAYLLAMARCA",
+        "MUNICIPIOS": [
+          {
+            "id": "huayllamarca",
+            "NOMBRE": "HUAYLLAMARCA"
+          }
+        ]
+      },
+      {
+        "id": "san_pedro_de_totora",
+        "NOMBRE": "SAN PEDRO DE TOTORA",
+        "CAPITAL": "TOTORA",
+        "MUNICIPIOS": [
+          {
+            "id": "totora-or",
+            "NOMBRE": "TOTORA"
+          }
+        ]
+      },
+      {
+        "id": "carangas",
+        "NOMBRE": "CARANGAS",
+        "CAPITAL": "CORQUE",
+        "MUNICIPIOS": [
+          {
+            "id": "corque",
+            "NOMBRE": "CORQUE"
+          },
+          {
+            "id": "choquecota",
+            "NOMBRE": "CHOQUECOTA"
+          }
+        ]
+      },
+      {
+        "id": "sud_carangas",
+        "NOMBRE": "SUD CARANGAS",
+        "CAPITAL": "SANTIAGO DE ANDAMARCA",
+        "MUNICIPIOS": [
+          {
+            "id": "santiago-de-andamarca",
+            "NOMBRE": "SANTIAGO DE ANDAMARCA"
+          },
+          {
+            "id": "belen-de-andamarca",
+            "NOMBRE": "BELÉN DE ANDAMARCA"
+          }
+        ]
+      },
+      {
+        "id": "ladislao_cabrera",
+        "NOMBRE": "LADISLAO CABRERA",
+        "CAPITAL": "SALINAS DE GARCI MENDOZA",
+        "MUNICIPIOS": [
+          {
+            "id": "salinas-de-garci-mendoza",
+            "NOMBRE": "SALINAS DE GARCI MENDOZA"
+          },
+          {
+            "id": "pampa-aullagas",
+            "NOMBRE": "PAMPA AULLAGAS"
+          }
+        ]
+      },
+      {
+        "id": "litoral",
+        "NOMBRE": "LITORAL",
+        "CAPITAL": "HUACHACALLA",
+        "MUNICIPIOS": [
+          {
+            "id": "huachacalla",
+            "NOMBRE": "HUACHACALLA"
+          },
+          {
+            "id": "escara",
+            "NOMBRE": "ESCARA"
+          },
+          {
+            "id": "cruz-de-machacamarca",
+            "NOMBRE": "CRUZ DE MACHACAMARCA"
+          },
+          {
+            "id": "yunguyo-de-litoral",
+            "NOMBRE": "YUNGUYO DE LITORAL"
+          },
+          {
+            "id": "esmeralda",
+            "NOMBRE": "ESMERALDA"
+          }
+        ]
+      },
+      {
+        "id": "sajama",
+        "NOMBRE": "SAJAMA",
+        "CAPITAL": "CURAHUARA DE CARANGAS",
+        "MUNICIPIOS": [
+          {
+            "id": "curahuara-de-carangas",
+            "NOMBRE": "CURAHUARA DE CARANGAS"
+          },
+          {
+            "id": "turco",
+            "NOMBRE": "TURCO"
+          }
+        ]
+      },
+      {
+        "id": "sabaya",
+        "NOMBRE": "SABAYA",
+        "CAPITAL": "SABAYA",
+        "MUNICIPIOS": [
+          {
+            "id": "sabaya",
+            "NOMBRE": "SABAYA"
+          },
+          {
+            "id": "coipasa",
+            "NOMBRE": "COIPASA"
+          },
+          {
+            "id": "chipaya",
+            "NOMBRE": "CHIPAYA"
+          }
+        ]
+      },
+      {
+        "id": "mejillones",
+        "NOMBRE": "MEJILLONES",
+        "CAPITAL": "LA RIVERA",
+        "MUNICIPIOS": [
+          {
+            "id": "la-rivera",
+            "NOMBRE": "LA RIVERA"
+          },
+          {
+            "id": "todos-santos",
+            "NOMBRE": "TODOS SANTOS"
+          },
+          {
+            "id": "carangas",
+            "NOMBRE": "CARANGAS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cochabamba",
+    "NOMBRE": "COCHABAMBA",
+    "CAPITAL": "COCHABAMBA",
+    "PROVINCIAS": [
+      {
+        "id": "cercado_cb",
+        "NOMBRE": "CERCADO",
+        "CAPITAL": "COCHABAMBA",
+        "MUNICIPIOS": [
+          {
+            "id": "cochabamba",
+            "NOMBRE": "COCHABAMBA"
+          }
+        ]
+      },
+      {
+        "id": "arque",
+        "NOMBRE": "ARQUE",
+        "CAPITAL": "ARQUE",
+        "MUNICIPIOS": [
+          {
+            "id": "arque",
+            "NOMBRE": "ARQUE"
+          },
+          {
+            "id": "tacopaya",
+            "NOMBRE": "TACOPAYA"
+          }
+        ]
+      },
+      {
+        "id": "capinota",
+        "NOMBRE": "CAPINOTA",
+        "CAPITAL": "VILLA CAPINOTA",
+        "MUNICIPIOS": [
+          {
+            "id": "villa-capinota",
+            "NOMBRE": "VILLA CAPINOTA"
+          },
+          {
+            "id": "santivanhez",
+            "NOMBRE": "SANTIVÁÑEZ"
+          },
+          {
+            "id": "sicaya",
+            "NOMBRE": "SICAYA"
+          }
+        ]
+      },
+      {
+        "id": "esteban_arze",
+        "NOMBRE": "ESTÉBAN ARZE",
+        "CAPITAL": "TARATA",
+        "MUNICIPIOS": [
+          {
+            "id": "tarata",
+            "NOMBRE": "TARATA"
+          },
+          {
+            "id": "arbieto",
+            "NOMBRE": "ARBIETO"
+          },
+          {
+            "id": "anzaldo",
+            "NOMBRE": "ANZALDO"
+          },
+          {
+            "id": "sacabamba",
+            "NOMBRE": "SACABAMBA"
+          }
+        ]
+      },
+      {
+        "id": "german_jordan",
+        "NOMBRE": "GERMÁN JORDÁN",
+        "CAPITAL": "CLIZA",
+        "MUNICIPIOS": [
+          {
+            "id": "cliza",
+            "NOMBRE": "CLIZA"
+          },
+          {
+            "id": "toco",
+            "NOMBRE": "TOCO"
+          },
+          {
+            "id": "tolata",
+            "NOMBRE": "TOLATA"
+          }
+        ]
+      },
+      {
+        "id": "punata",
+        "NOMBRE": "PUNATA",
+        "CAPITAL": "PUNATA",
+        "MUNICIPIOS": [
+          {
+            "id": "punata",
+            "NOMBRE": "PUNATA"
+          },
+          {
+            "id": "villa-rivero",
+            "NOMBRE": "VILLA RIVERO"
+          },
+          {
+            "id": "san-benito",
+            "NOMBRE": "SAN BENITO"
+          },
+          {
+            "id": "tacachi",
+            "NOMBRE": "TACACHI"
+          },
+          {
+            "id": "cuchumuela",
+            "NOMBRE": "CUCHUMUELA"
+          }
+        ]
+      },
+      {
+        "id": "tapacari",
+        "NOMBRE": "TAPACARÍ",
+        "CAPITAL": "TAPACARÍ",
+        "MUNICIPIOS": [
+          {
+            "id": "tapacari",
+            "NOMBRE": "TAPACARÍ"
+          }
+        ]
+      },
+      {
+        "id": "bolivar",
+        "NOMBRE": "BOLÍVAR",
+        "CAPITAL": "BOLÍVAR",
+        "MUNICIPIOS": [
+          {
+            "id": "bolivar",
+            "NOMBRE": "BOLÍVAR"
+          }
+        ]
+      },
+      {
+        "id": "arani",
+        "NOMBRE": "ARANI",
+        "CAPITAL": "ARANI",
+        "MUNICIPIOS": [
+          {
+            "id": "arani",
+            "NOMBRE": "ARANI"
+          },
+          {
+            "id": "vacas",
+            "NOMBRE": "VACAS"
+          }
+        ]
+      },
+      {
+        "id": "quillacollo",
+        "NOMBRE": "QUILLACOLLO",
+        "CAPITAL": "QUILLACOLLO",
+        "MUNICIPIOS": [
+          {
+            "id": "quillacollo",
+            "NOMBRE": "QUILLACOLLO"
+          },
+          {
+            "id": "sipe-sipe",
+            "NOMBRE": "SIPE SIPE"
+          },
+          {
+            "id": "tiquipaya",
+            "NOMBRE": "TIQUIPAYA"
+          },
+          {
+            "id": "vinto",
+            "NOMBRE": "VINTO"
+          },
+          {
+            "id": "colcapirhua",
+            "NOMBRE": "COLCAPIRHUA"
+          }
+        ]
+      },
+      {
+        "id": "ayopaya",
+        "NOMBRE": "AYOPAYA",
+        "CAPITAL": "INDEPENDENCIA",
+        "MUNICIPIOS": [
+          {
+            "id": "independencia",
+            "NOMBRE": "INDEPENDENCIA"
+          },
+          {
+            "id": "morochata",
+            "NOMBRE": "MOROCHATA"
+          },
+          {
+            "id": "cocapata",
+            "NOMBRE": "COCAPATA"
+          }
+        ]
+      },
+      {
+        "id": "chapare",
+        "NOMBRE": "CHAPARE",
+        "CAPITAL": "SACABA",
+        "MUNICIPIOS": [
+          {
+            "id": "sacaba",
+            "NOMBRE": "SACABA"
+          },
+          {
+            "id": "colomi",
+            "NOMBRE": "COLOMI"
+          },
+          {
+            "id": "villa-tunari",
+            "NOMBRE": "VILLA TUNARI"
+          }
+        ]
+      },
+      {
+        "id": "tiraque",
+        "NOMBRE": "TIRAQUE",
+        "CAPITAL": "TIRAQUE",
+        "MUNICIPIOS": [
+          {
+            "id": "tiraque",
+            "NOMBRE": "TIRAQUE"
+          },
+          {
+            "id": "shinahota",
+            "NOMBRE": "SHINAHOTA"
+          }
+        ]
+      },
+      {
+        "id": "carrasco",
+        "NOMBRE": "CARRASCO",
+        "CAPITAL": "TOTORA",
+        "MUNICIPIOS": [
+          {
+            "id": "totora-cb",
+            "NOMBRE": "TOTORA"
+          },
+          {
+            "id": "pojo",
+            "NOMBRE": "POJO"
+          },
+          {
+            "id": "pocoma",
+            "NOMBRE": "POCOMA"
+          },
+          {
+            "id": "chimore",
+            "NOMBRE": "CHIMORÉ"
+          },
+          {
+            "id": "puerto-villarroel",
+            "NOMBRE": "PUERTO VILLARROEL"
+          },
+          {
+            "id": "entre-rios",
+            "NOMBRE": "ENTRE RÍOS"
+          }
+        ]
+      },
+      {
+        "id": "campero",
+        "NOMBRE": "CAMPERO",
+        "CAPITAL": "AIQUILE",
+        "MUNICIPIOS": [
+          {
+            "id": "aiquile",
+            "NOMBRE": "AIQUILE"
+          },
+          {
+            "id": "pasorapa",
+            "NOMBRE": "PASORAPA"
+          },
+          {
+            "id": "omerque",
+            "NOMBRE": "OMERQUE"
+          }
+        ]
+      },
+      {
+        "id": "mizque",
+        "NOMBRE": "MIZQUE",
+        "CAPITAL": "MIZQUE",
+        "MUNICIPIOS": [
+          {
+            "id": "mizque",
+            "NOMBRE": "MIZQUE"
+          },
+          {
+            "id": "vila-vila",
+            "NOMBRE": "VILA VILA"
+          },
+          {
+            "id": "alalay",
+            "NOMBRE": "ALALAY"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tarija",
+    "NOMBRE": "TARIJA",
+    "CAPITAL": "TARIJA",
+    "PROVINCIAS": [
+      {
+        "id": "cercado_tj",
+        "NOMBRE": "CERCADO",
+        "CAPITAL": "TARIJA",
+        "MUNICIPIOS": [
+          {
+            "id": "tarija",
+            "NOMBRE": "TARIJA"
+          }
+        ]
+      },
+      {
+        "id": "o_connor",
+        "NOMBRE": "O'CONNOR",
+        "CAPITAL": "SAN LUIS DE ENTRE RÍOS",
+        "MUNICIPIOS": [
+          {
+            "id": "san-luis-de-entre-rios",
+            "NOMBRE": "SAN LUIS DE ENTRE RÍOS"
+          }
+        ]
+      },
+      {
+        "id": "aviles",
+        "NOMBRE": "AVILÉS",
+        "CAPITAL": "URIONDO",
+        "MUNICIPIOS": [
+          {
+            "id": "uriondo",
+            "NOMBRE": "URIONDO"
+          },
+          {
+            "id": "yunchara",
+            "NOMBRE": "YUNCHARÁ"
+          }
+        ]
+      },
+      {
+        "id": "mendez",
+        "NOMBRE": "MÉNDEZ",
+        "CAPITAL": "VILLA DE SAN LORENZO",
+        "MUNICIPIOS": [
+          {
+            "id": "villa-de-san-lorenzo",
+            "NOMBRE": "VILLA DE SAN LORENZO"
+          },
+          {
+            "id": "el-puente-tj",
+            "NOMBRE": "EL PUENTE"
+          }
+        ]
+      },
+      {
+        "id": "arce",
+        "NOMBRE": "ARCE",
+        "CAPITAL": "PADCAYA",
+        "MUNICIPIOS": [
+          {
+            "id": "padcaya",
+            "NOMBRE": "PADCAYA"
+          },
+          {
+            "id": "bermejo",
+            "NOMBRE": "BERMEJO"
+          }
+        ]
+      },
+      {
+        "id": "gran_chaco",
+        "NOMBRE": "GRAN CHACO",
+        "CAPITAL": "YACUIBA",
+        "MUNICIPIOS": [
+          {
+            "id": "yacuiba",
+            "NOMBRE": "YACUIBA"
+          },
+          {
+            "id": "carapari",
+            "NOMBRE": "CARAPARÍ"
+          },
+          {
+            "id": "villamontes",
+            "NOMBRE": "VILLAMONTES"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "santa_cruz",
+    "NOMBRE": "SANTA CRUZ",
+    "CAPITAL": "SANTA CRUZ",
+    "PROVINCIAS": [
+      {
+        "id": "andres_ibanhez",
+        "NOMBRE": "ANDRÉS IBÁÑEZ",
+        "CAPITAL": "SANTA CRUZ",
+        "MUNICIPIOS": [
+          {
+            "id": "santa-cruz",
+            "NOMBRE": "SANTA CRUZ"
+          },
+          {
+            "id": "cotoca",
+            "NOMBRE": "COTOCA"
+          },
+          {
+            "id": "porongo",
+            "NOMBRE": "PORONGO"
+          },
+          {
+            "id": "la-guardia",
+            "NOMBRE": "LA GUARDIA"
+          },
+          {
+            "id": "el-torno",
+            "NOMBRE": "EL TORNO"
+          }
+        ]
+      },
+      {
+        "id": "obispo_santiesteban",
+        "NOMBRE": "OBISPO SANTIESTEBAN",
+        "CAPITAL": "MONTERO",
+        "MUNICIPIOS": [
+          {
+            "id": "montero",
+            "NOMBRE": "MONTERO"
+          },
+          {
+            "id": "general-saavedra",
+            "NOMBRE": "GENERAL SAAVEDRA"
+          },
+          {
+            "id": "mineros",
+            "NOMBRE": "MINEROS"
+          },
+          {
+            "id": "fernandez-alonso",
+            "NOMBRE": "FERNÁNDEZ ALONSO"
+          },
+          {
+            "id": "san-pedro-sc",
+            "NOMBRE": "SAN PEDRO"
+          }
+        ]
+      },
+      {
+        "id": "nhuflo_chavez",
+        "NOMBRE": "ÑUFLO CHÁVEZ",
+        "CAPITAL": "CONCEPCIÓN",
+        "MUNICIPIOS": [
+          {
+            "id": "concepcion",
+            "NOMBRE": "CONCEPCIÓN"
+          },
+          {
+            "id": "san-javier-sc",
+            "NOMBRE": "SAN JAVIER"
+          },
+          {
+            "id": "san-ramon-sc",
+            "NOMBRE": "SAN RAMÓN"
+          },
+          {
+            "id": "san-julian",
+            "NOMBRE": "SAN JULIÁN"
+          },
+          {
+            "id": "san-antonio-de-lomerio",
+            "NOMBRE": "SAN ANTONIO DE LOMERÍO"
+          },
+          {
+            "id": "cuatro-canhadas",
+            "NOMBRE": "CUATRO CAÑADAS"
+          }
+        ]
+      },
+      {
+        "id": "cordillera",
+        "NOMBRE": "CORDILLERA",
+        "CAPITAL": "LAGUNILLAS",
+        "MUNICIPIOS": [
+          {
+            "id": "lagunillas",
+            "NOMBRE": "LAGUNILLAS"
+          },
+          {
+            "id": "charagua",
+            "NOMBRE": "CHARAGUA"
+          },
+          {
+            "id": "cabezas",
+            "NOMBRE": "CABEZAS"
+          },
+          {
+            "id": "cuevo",
+            "NOMBRE": "CUEVO"
+          },
+          {
+            "id": "gutierrez",
+            "NOMBRE": "GUTIÉRREZ"
+          },
+          {
+            "id": "camiri",
+            "NOMBRE": "CAMIRI"
+          },
+          {
+            "id": "boyuibe",
+            "NOMBRE": "BOYUIBE"
+          }
+        ]
+      },
+      {
+        "id": "ichilo",
+        "NOMBRE": "ICHILO",
+        "CAPITAL": "BUENA VISTA",
+        "MUNICIPIOS": [
+          {
+            "id": "buena-vista",
+            "NOMBRE": "BUENA VISTA"
+          },
+          {
+            "id": "san-carlos",
+            "NOMBRE": "SAN CARLOS"
+          },
+          {
+            "id": "yapacani",
+            "NOMBRE": "YAPACANÍ"
+          },
+          {
+            "id": "san-juan-de-yapacani",
+            "NOMBRE": "SAN JUAN DE YAPACANÍ"
+          }
+        ]
+      },
+      {
+        "id": "chiquitos",
+        "NOMBRE": "CHIQUITOS",
+        "CAPITAL": "SAN JOSÉ DE CHIQUITOS",
+        "MUNICIPIOS": [
+          {
+            "id": "san-jose-de-chiquitos",
+            "NOMBRE": "SAN JOSÉ DE CHIQUITOS"
+          },
+          {
+            "id": "pailon",
+            "NOMBRE": "PAILÓN"
+          },
+          {
+            "id": "robore",
+            "NOMBRE": "ROBORÉ"
+          }
+        ]
+      },
+      {
+        "id": "jose_miguel_de_velasco",
+        "NOMBRE": "JOSÉ MIGUEL DE VELASCO",
+        "CAPITAL": "SAN IGNACIO DE VELASCO",
+        "MUNICIPIOS": [
+          {
+            "id": "san-ignacio-de-velasco",
+            "NOMBRE": "SAN IGNACIO DE VELASCO"
+          },
+          {
+            "id": "san-rafael-de-velasco",
+            "NOMBRE": "SAN RAFAEL DE VELASCO"
+          },
+          {
+            "id": "san-miguel-de-velasco",
+            "NOMBRE": "SAN MIGUEL DE VELASCO"
+          }
+        ]
+      },
+      {
+        "id": "warnes",
+        "NOMBRE": "WARNES",
+        "CAPITAL": "WARNES",
+        "MUNICIPIOS": [
+          {
+            "id": "warnes",
+            "NOMBRE": "WARNES"
+          },
+          {
+            "id": "okinawa",
+            "NOMBRE": "OKINAWA"
+          }
+        ]
+      },
+      {
+        "id": "sara",
+        "NOMBRE": "SARA",
+        "CAPITAL": "PORTACHUELO",
+        "MUNICIPIOS": [
+          {
+            "id": "portachuelo",
+            "NOMBRE": "PORTACHUELO"
+          },
+          {
+            "id": "santa-rosa-del-sara",
+            "NOMBRE": "SANTA ROSA DEL SARA"
+          },
+          {
+            "id": "colpa-belgica",
+            "NOMBRE": "COLPA BÉLGICA"
+          }
+        ]
+      },
+      {
+        "id": "guarayos",
+        "NOMBRE": "GUARAYOS",
+        "CAPITAL": "ASCENCIÓN DE GUARAYOS",
+        "MUNICIPIOS": [
+          {
+            "id": "ascencion-de-guarayos",
+            "NOMBRE": "ASCENCIÓN DE GUARAYOS"
+          },
+          {
+            "id": "urubicha",
+            "NOMBRE": "URUBICHÁ"
+          },
+          {
+            "id": "el-puente-sc",
+            "NOMBRE": "EL PUENTE"
+          }
+        ]
+      },
+      {
+        "id": "german_busch",
+        "NOMBRE": "GERMÁN BUSCH",
+        "CAPITAL": "PUERTO SUÁREZ",
+        "MUNICIPIOS": [
+          {
+            "id": "puerto-suarez",
+            "NOMBRE": "PUERTO SUÁREZ"
+          },
+          {
+            "id": "puerto-quijarro",
+            "NOMBRE": "PUERTO QUIJARRO"
+          },
+          {
+            "id": "el-carmen-rivero-torrez",
+            "NOMBRE": "EL CARMEN RIVERO TÓRREZ"
+          }
+        ]
+      },
+      {
+        "id": "florida",
+        "NOMBRE": "FLORIDA",
+        "CAPITAL": "SAMAIPATA",
+        "MUNICIPIOS": [
+          {
+            "id": "samaipata",
+            "NOMBRE": "SAMAIPATA"
+          },
+          {
+            "id": "pampagrande",
+            "NOMBRE": "PAMPAGRANDE"
+          },
+          {
+            "id": "mairana",
+            "NOMBRE": "MAIRANA"
+          },
+          {
+            "id": "quirusillas",
+            "NOMBRE": "QUIRUSILLAS"
+          }
+        ]
+      },
+      {
+        "id": "vallegrande",
+        "NOMBRE": "VALLEGRANDE",
+        "CAPITAL": "VALLEGRANDE",
+        "MUNICIPIOS": [
+          {
+            "id": "vallegrande",
+            "NOMBRE": "VALLEGRANDE"
+          },
+          {
+            "id": "el-trigal",
+            "NOMBRE": "EL TRIGAL"
+          },
+          {
+            "id": "moro-moro",
+            "NOMBRE": "MORO MORO"
+          },
+          {
+            "id": "postrervalle",
+            "NOMBRE": "POSTRERVALLE"
+          },
+          {
+            "id": "pucara",
+            "NOMBRE": "PUCARA "
+          }
+        ]
+      },
+      {
+        "id": "manuel_maria_caballero",
+        "NOMBRE": "MANUEL MARÍA CABALLERO",
+        "CAPITAL": "COMARAPA",
+        "MUNICIPIOS": [
+          {
+            "id": "comarapa",
+            "NOMBRE": "COMARAPA"
+          },
+          {
+            "id": "saipina",
+            "NOMBRE": "SAIPINA"
+          }
+        ]
+      },
+      {
+        "id": "angel_sandoval",
+        "NOMBRE": "ÁNGEL SANDÓVAL",
+        "CAPITAL": "SAN MATÍAS",
+        "MUNICIPIOS": [
+          {
+            "id": "san-matias",
+            "NOMBRE": "SAN MATÍAS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beni",
+    "NOMBRE": "BENI",
+    "CAPITAL": "TRINIDAD",
+    "PROVINCIAS": [
+      {
+        "id": "cercado_bn",
+        "NOMBRE": "CERCADO",
+        "CAPITAL": "TRINIDAD",
+        "MUNICIPIOS": [
+          {
+            "id": "trinidad",
+            "NOMBRE": "TRINIDAD"
+          },
+          {
+            "id": "san-javier-bn",
+            "NOMBRE": "SAN JAVIER"
+          }
+        ]
+      },
+      {
+        "id": "antonio_vaca_diez",
+        "NOMBRE": "ANTONIO VACA DIEZ",
+        "CAPITAL": "RIBERALTA",
+        "MUNICIPIOS": [
+          {
+            "id": "riberalta",
+            "NOMBRE": "RIBERALTA"
+          },
+          {
+            "id": "guayaramerin",
+            "NOMBRE": "GUAYARAMERÍN"
+          }
+        ]
+      },
+      {
+        "id": "jose_ballivian",
+        "NOMBRE": "JOSÉ BALLIVIÁN",
+        "CAPITAL": "REYES",
+        "MUNICIPIOS": [
+          {
+            "id": "reyes",
+            "NOMBRE": "REYES"
+          },
+          {
+            "id": "san-borja",
+            "NOMBRE": "SAN BORJA"
+          },
+          {
+            "id": "santa-rosa-bni",
+            "NOMBRE": "SANTA ROSA "
+          },
+          {
+            "id": "rurrenabaque",
+            "NOMBRE": "RURRENABAQUE"
+          }
+        ]
+      },
+      {
+        "id": "santa_ana_de_yacuma",
+        "NOMBRE": "SANTA ANA DE YACUMA",
+        "CAPITAL": "SANTA ANA DE YACUMA",
+        "MUNICIPIOS": [
+          {
+            "id": "santa-ana-de-yacuma",
+            "NOMBRE": "SANTA ANA DE YACUMA"
+          },
+          {
+            "id": "exaltacion",
+            "NOMBRE": "EXALTACIÓN"
+          }
+        ]
+      },
+      {
+        "id": "moxos",
+        "NOMBRE": "MOXOS",
+        "CAPITAL": "SAN IGNACIO DE MOXOS",
+        "MUNICIPIOS": [
+          {
+            "id": "san-ignacio-de-moxos",
+            "NOMBRE": "SAN IGNACIO DE MOXOS"
+          }
+        ]
+      },
+      {
+        "id": "marban",
+        "NOMBRE": "MARBÁN",
+        "CAPITAL": "LORETO",
+        "MUNICIPIOS": [
+          {
+            "id": "loreto",
+            "NOMBRE": "LORETO"
+          },
+          {
+            "id": "san-andres",
+            "NOMBRE": "SAN ANDRÉS "
+          }
+        ]
+      },
+      {
+        "id": "mamore",
+        "NOMBRE": "MAMORÉ",
+        "CAPITAL": "SAN JOAQUÍN",
+        "MUNICIPIOS": [
+          {
+            "id": "san-joaquin",
+            "NOMBRE": "SAN JOAQUÍN"
+          },
+          {
+            "id": "san-ramon-bn",
+            "NOMBRE": "SAN RAMÓN"
+          },
+          {
+            "id": "puerto-siles",
+            "NOMBRE": "PUERTO SILES"
+          }
+        ]
+      },
+      {
+        "id": "itenez",
+        "NOMBRE": "ITENEZ",
+        "CAPITAL": "MAGDALENA",
+        "MUNICIPIOS": [
+          {
+            "id": "magdalena",
+            "NOMBRE": "MAGDALENA"
+          },
+          {
+            "id": "baures",
+            "NOMBRE": "BAURES"
+          },
+          {
+            "id": "huacaraje",
+            "NOMBRE": "HUACARAJE"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pando",
+    "NOMBRE": "PANDO",
+    "CAPITAL": "COBIJA",
+    "PROVINCIAS": [
+      {
+        "id": "nicolas_suarez",
+        "NOMBRE": "NICOLÁS SUÁREZ",
+        "CAPITAL": "PORVENIR",
+        "MUNICIPIOS": [
+          {
+            "id": "cobija",
+            "NOMBRE": "COBIJA"
+          },
+          {
+            "id": "porvenir",
+            "NOMBRE": "PORVENIR"
+          },
+          {
+            "id": "bolpebra",
+            "NOMBRE": "BOLPEBRA"
+          },
+          {
+            "id": "bellaflor",
+            "NOMBRE": "BELLAFLOR"
+          }
+        ]
+      },
+      {
+        "id": "manuripi",
+        "NOMBRE": "MANURIPI",
+        "CAPITAL": "PUERTO RICO",
+        "MUNICIPIOS": [
+          {
+            "id": "puerto-rico",
+            "NOMBRE": "PUERTO RICO"
+          },
+          {
+            "id": "san-pedro-pd",
+            "NOMBRE": "SAN PEDRO"
+          },
+          {
+            "id": "filadelfia",
+            "NOMBRE": "FILADELFIA"
+          }
+        ]
+      },
+      {
+        "id": "madre_de_dios",
+        "NOMBRE": "MADRE DE DIOS",
+        "CAPITAL": "GONZALO MORENO",
+        "MUNICIPIOS": [
+          {
+            "id": "gonzalo-moreno",
+            "NOMBRE": "GONZALO MORENO"
+          },
+          {
+            "id": "san-lorenzo",
+            "NOMBRE": "SAN LORENZO"
+          },
+          {
+            "id": "sena",
+            "NOMBRE": "SENA"
+          }
+        ]
+      },
+      {
+        "id": "abuna",
+        "NOMBRE": "ABUNÁ",
+        "CAPITAL": "SANTA ROSA DE ABUNÁ",
+        "MUNICIPIOS": [
+          {
+            "id": "santa-rosa-de-abuna",
+            "NOMBRE": "SANTA ROSA DE ABUNÁ"
+          },
+          {
+            "id": "ingavi",
+            "NOMBRE": "INGAVI"
+          }
+        ]
+      },
+      {
+        "id": "federico_roman",
+        "NOMBRE": "FEDERICO ROMÁN",
+        "CAPITAL": "NUEVA ESPERANZA",
+        "MUNICIPIOS": [
+          {
+            "id": "nueva-esperanza",
+            "NOMBRE": "NUEVA ESPERANZA"
+          },
+          {
+            "id": "villa-nueva",
+            "NOMBRE": "VILLA NUEVA"
+          },
+          {
+            "id": "santos-mercado",
+            "NOMBRE": "SANTOS MERCADO"
+          }
+        ]
+      }
+    ]
+  }
+]
